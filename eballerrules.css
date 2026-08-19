@@ -1,0 +1,100 @@
+ 
+   * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   color: white;
+  }
+   body { 
+     background-color: #1e1e1e;
+   }
+  #myHeader {
+     display: flex;
+     flex-direction: row;
+     border-top: 5px solid blueviolent;
+     background: #333333;
+     hieght: 20px;
+     margin-top: 40px;
+     color: white;
+     
+     font-weight: bold;   
+     padding: 10px;
+     align-items: center;
+         
+}
+  #myHeader > p {
+     font-size: 1.5rem;
+     font-family: Tahoma, sans-serif;
+}
+ #mySpan {
+     color: blueviolet;
+     font-weight: bold;
+   }
+  .rules {
+     border: 2px solid blueviolet;
+     padding: 5px;
+     display: flex;
+     flex-direction: row;
+     width: 90vw;
+     border-radius: 10px;
+     align-items: center;
+     margin-bottom: 5px;
+  }
+
+   .rules > p {
+       padding: 10px;
+       background: blueviolent;
+       font-family: Impact, sans-serif;
+       font-size: 2rem;
+      }
+    .rules > div {
+       margin-right: 10px;
+       font-family: Arial, sans-serif;
+       font-size: 1rem;
+       font-weight: bold;
+       color: rgba(252, 252, 252, 0.5);
+      }
+    #head h1 {
+      font-family: Impact, sans-serif; 
+      font-weight: bold;
+      color: white;
+       margin-left: 15px;
+      }
+    #head p {
+      font-family: monaco, sans-serif;
+      color: rgba(252, 252, 252, 0.5);
+      margin-left: 15px;
+}
+   #allrule {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-left: 15px;
+      } 
+    #rulHeader {
+        font-family: Impact, Arial;
+        font-size: 1.3rem;
+        color: white;
+    }
+    #logo {
+       width: 50px;
+       height: 50px;
+       border-radius: 50%;
+       margin-left: 15px;
+       margin-right: 15px;
+   } 
+   #myFooter {
+      background-color: white;
+      margin-top: 20px;
+      }
+  #myFooter > p {
+      font-family: Arial Black;
+      text-align: center;
+      color: black;
+      } 
+  #myFair {
+      font-weight: bold;
+  }
+  
+        
